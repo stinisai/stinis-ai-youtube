@@ -5,25 +5,12 @@ import re
 import statistics
 import time
 import urllib.parse
-import urllib.request
 from xml.etree import ElementTree as ET
+
+from zoeken import fetch, find_channels
 
 BASE = "https://www.youtube.com"
 ID = r"UC[A-Za-z0-9_-]{22}"
-
-
-def fetch(url):
-    request = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": "Mozilla/5.0 (compatible; StinisAI/1.0; +https://stinis.be)",
-            "Accept-Language": "en-US,en;q=0.8",
-        },
-    )
-    with urllib.request.urlopen(request, timeout=15) as response:
-        if urllib.parse.urlsplit(response.url).hostname == "consent.youtube.com":
-            raise ValueError("Toestemmingspagina ontvangen. Probeer een UC-kanaal-ID.")
-        return response.read(6_000_000).decode("utf-8", "replace")
 
 
 def resolve(ref):
@@ -46,6 +33,16 @@ def resolve(ref):
         found = re.search(pattern + "(" + ID + ')"', page)
         if found:
             return found[1]
+    if prefix == "@":
+        handle = "@" + match[1]
+        matches = {
+            channel["channel_id"]
+            for channel in find_channels(handle)
+            if channel["handle"].casefold() == handle.casefold()
+            and re.fullmatch(ID, channel["channel_id"])
+        }
+        if len(matches) == 1:
+            return matches.pop()
     raise ValueError("Kanaal niet gevonden. Probeer de UC-kanaal-ID.")
 
 

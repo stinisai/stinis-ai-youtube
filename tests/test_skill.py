@@ -176,6 +176,18 @@ class SkillTests(unittest.TestCase):
         self.assertEqual(rows[0]["title"], "Jan & Piet")
         self.assertIn("UUSH", fetch.call_args.args[0])
 
+    @patch("kanalen.fetch", return_value="<html></html>")
+    @patch("kanalen.find_channels")
+    def test_exact_handle_fallback(self, search, _fetch):
+        cid = "UC" + "A" * 22
+        search.return_value = [{"handle": "@demo", "channel_id": cid}]
+        self.assertEqual(kanalen.resolve("@Demo"), cid)
+        with self.assertRaises(ValueError):
+            kanalen.resolve("@DemoExtra")
+        search.return_value.append({"handle": "@Demo", "channel_id": "UC" + "B" * 22})
+        with self.assertRaises(ValueError):
+            kanalen.resolve("@Demo")
+
     @patch("zoeken.fetch")
     def test_search(self, fetch):
         fetch.return_value = 'var ytInitialData = {"channelRenderer":{"channelId":"1","title":{"simpleText":"Demo"}}};</script>'

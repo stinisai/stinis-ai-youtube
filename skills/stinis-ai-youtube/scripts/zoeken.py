@@ -3,8 +3,21 @@
 import json
 import re
 import urllib.parse
+import urllib.request
 
-from kanalen import fetch
+
+def fetch(url):
+    request = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; StinisAI/1.0; +https://stinis.be)",
+            "Accept-Language": "en-US,en;q=0.8",
+        },
+    )
+    with urllib.request.urlopen(request, timeout=15) as response:
+        if urllib.parse.urlsplit(response.url).hostname == "consent.youtube.com":
+            raise ValueError("Toestemmingspagina ontvangen. Probeer een UC-kanaal-ID.")
+        return response.read(6_000_000).decode("utf-8", "replace")
 
 
 def subscribers(text):
