@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:07,500
+Alle werkuren staan op deze offerte. Toch ontbreekt er iets.
+
+2
+00:00:08,000 --> 00:00:09,000
+Euh.
+
+3
+00:00:11,000 --> 00:00:19,500
+De rit naar de klant staat nergens vermeld.
+
+4
+00:00:20,000 --> 00:00:25,000
+Ik vertel je eerst even hoe ik mijn zaak begonnen ben.
+
+5
+00:00:27,000 --> 00:00:39,500
+Hier voeg ik de ritprijs toe onder de werkuren.
+
+6
+00:00:40,000 --> 00:00:49,000
+Nu controleer ik het totaal met mijn rekenmachine.
+
+7
+00:00:50,000 --> 00:01:00,000
+Het totaal klopt. Ik bewaar een leeg sjabloon met de ritprijs erbij.

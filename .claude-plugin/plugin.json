@@ -1,0 +1,10 @@
+{
+  "name": "stinis-ai-youtube",
+  "description": "Maak je volgende YouTube-video met Stinis AI. Van kanaalanalyse en script tot montage, Shorts en reacties.",
+  "version": "1.0.0",
+  "author": { "name": "Stinis AI", "url": "https://stinis.be" },
+  "homepage": "https://stinis.be",
+  "repository": "https://github.com/Safix94/stinis-ai-youtube",
+  "license": "MIT",
+  "keywords": ["youtube", "stinis-ai", "nederlands", "shorts", "video"]
+}

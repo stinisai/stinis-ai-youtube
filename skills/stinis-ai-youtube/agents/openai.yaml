@@ -1,0 +1,6 @@
+interface:
+  display_name: "Stinis AI | YouTube"
+  short_description: "Plan, schrijf en verbeter je YouTube-content"
+  brand_color: "#FF5C35"
+  icon_large: "./assets/stinis.svg"
+  default_prompt: "Gebruik $stinis-ai-youtube om mijn volgende video voor te bereiden."

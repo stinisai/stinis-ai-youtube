@@ -1,0 +1,13 @@
+{
+  "name": "stinis-ai",
+  "description": "Praktische Nederlandstalige skills van Stinis AI.",
+  "owner": { "name": "Stinis AI", "url": "https://stinis.be" },
+  "plugins": [
+    {
+      "name": "stinis-ai-youtube",
+      "source": "./",
+      "description": "Eén Nederlandstalige YouTube-skill met elf taken voor videomakers.",
+      "category": "productivity"
+    }
+  ]
+}

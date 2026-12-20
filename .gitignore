@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+.stinis-ai/
+youtube-week-*.md
+.env*
+.DS_Store
