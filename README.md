@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Safix94/stinis-ai-youtube/releases/latest/download/stinis-ai-youtube.zip"><strong>Download de skill (.zip)</strong></a>
+  <a href="https://github.com/Safix94/stinis-ai-youtube/releases/download/v1.0.1/stinis-ai-youtube.zip"><strong>Download de skill (.zip)</strong></a>
   · <a href="#installeren">Installeren</a>
   · <a href="#elf-taken">Voorbeeldvragen</a>
   · <a href="https://stinis.be">Stinis AI</a>
@@ -37,7 +37,7 @@ Kies één van de volgende manieren. De skill maakt concepten. Je houdt zelf de 
 
 ### Met het ZIP-bestand
 
-1. [Download de ZIP](https://github.com/Safix94/stinis-ai-youtube/releases/latest/download/stinis-ai-youtube.zip) en pak die uit.
+1. [Download de ZIP](https://github.com/Safix94/stinis-ai-youtube/releases/download/v1.0.1/stinis-ai-youtube.zip) en pak die uit.
 2. Kopieer de map `stinis-ai-youtube` met `SKILL.md` direct erin naar `~/.claude/skills/` voor Claude Code of `~/.agents/skills/` voor Codex. Op Windows is `~` je gebruikersmap. Maak de mappen aan als ze ontbreken.
 3. Start een nieuwe sessie. Gebruik `/stinis-ai-youtube` in Claude Code of `$stinis-ai-youtube` in Codex, gevolgd door je vraag.
 
